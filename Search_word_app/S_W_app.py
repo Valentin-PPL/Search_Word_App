@@ -17,7 +17,7 @@ search_button2 = sg.Button("Search", size=6, tooltip="suchen", key="suchen")
 
 exit_button = sg.Button("Exit")
 
-window = sg.Window("Search_word_app",
+window = sg.Window("Search_Word_App",
                    layout=[[clock],
                            [label1],
                            [input_box1, search_button1],
@@ -32,7 +32,8 @@ while True:
     if event in (sg.WIN_CLOSED, "Exit"):
         break
 
-    window["clock"].update(value=time.strftime("%b %d, %Y %H:%M:%S"))
+    window["clock"].update(value=time.strftime("                                                                          "
+                                               "%b %d, %Y %H:%M:%S"))
 
     if event =="Search":
         term = values["word"]
