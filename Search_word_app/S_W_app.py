@@ -37,21 +37,25 @@ while True:
 
     if event =="Search":
         term = values["word"]
-        webbrowser.open("https://www.google.com/search?q=" + term + " meaning")
-        if term.strip():
+
+        if not term:
+            sg.popup("Please add a word first, to translate", font=("Helvetica", 11))
+        elif term.strip():
             sg.popup(f"You search for: {term}", font=("Helvetica", 11))
-        else:
-            sg.popup("Please enter a search term.", font=("Helvetica", 11))
+            webbrowser.open("https://www.google.com/search?q=" + term + " meaning")
+
 
     # "https://www.youtube.com/results?search_query="
 
     elif event == "suchen":
         term = values["wort"]
-        webbrowser.open("https://www.google.com/search?q=" + term + " Bedeutung")
-        if term.strip():
+
+        if not term:
+            sg.popup("Please add a word first, to translate", font=("Helvetica", 11))
+        elif term.strip():
             sg.popup(f"You search for: {term}", font=("Helvetica, 11"))
-        else:
-            sg.popup("Please enter a search term.", font=("Helvetica", 11))
+            webbrowser.open("https://www.google.com/search?q=" + term + " Bedeutung")
+
 
 window.close()
 
