@@ -1,5 +1,5 @@
+import function
 import FreeSimpleGUI as sg
-import webbrowser
 import time
 
 sg.theme("Black")
@@ -41,8 +41,8 @@ while True:
         if not term:
             sg.popup("Please add a word first, to translate", font=("Helvetica", 11))
         elif term.strip():
-            sg.popup(f"You search for: {term}", font=("Helvetica", 11))
-            webbrowser.open("https://www.google.com/search?q=" + term + " meaning")
+            # sg.popup(f"You search for: {term}", font=("Helvetica", 11))
+            function.search_meaning(term)
 
 
     # "https://www.youtube.com/results?search_query="
@@ -53,8 +53,8 @@ while True:
         if not term:
             sg.popup("Please add a word first, to translate", font=("Helvetica", 11))
         elif term.strip():
-            sg.popup(f"You search for: {term}", font=("Helvetica, 11"))
-            webbrowser.open("https://www.google.com/search?q=" + term + " Bedeutung")
+            # sg.popup(f"You search for: {term}", font=("Helvetica, 11"))
+           function.search_bedeutung(term)
 
 
 window.close()
